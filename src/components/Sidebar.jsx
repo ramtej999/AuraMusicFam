@@ -17,6 +17,7 @@ const Sidebar = ({ isOpen, toggle }) => {
         <div className={cn(
             "h-screen bg-black flex flex-col fixed left-0 top-0 z-40 border-r border-white/10 pb-24 transition-all duration-300",
             isOpen ? "w-64" : "w-20"
+                
         )}>
             {/* Header / Toggle */}
             <div className="p-6 flex items-center justify-between">
